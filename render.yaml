@@ -3,7 +3,5 @@ services:
     name: adminer
     env: php
     plan: free
-    buildCommand: |
-      wget https://github.com/vrana/adminer/releases/download/v4.8.1/adminer-4.8.1.php -O index.php
-      wget https://raw.githubusercontent.com/vrana/adminer/master/designs/pappu687/adminer.css -O adminer.css
-    startCommand: php -S 0.0.0.0:8000
+    buildCommand: "wget https://github.com/vrana/adminer/releases/download/v4.8.1/adminer-4.8.1.php -O index.php"
+    startCommand: "php -S 0.0.0.0:8000"
